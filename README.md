@@ -4,7 +4,7 @@ A production-quality Retrieval-Augmented Generation pipeline built with Python, 
 
 ---
 
-## Project
+## Project key points
 
 1. **Character vs Semantic Chunking** — Why splitting at fixed byte counts destroys code blocks and mixes topics, and how splitting at Markdown `##` headers preserves meaning boundaries.
 2. **Hybrid Chunking** — How a word-count gate triggers `###` sub-splitting for oversized sections, combining the best of structural and size-aware chunking.
